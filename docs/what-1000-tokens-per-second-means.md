@@ -44,4 +44,4 @@ Follow the [benchmark protocol](benchmark-protocol.md), run both configurations 
 
 ---
 
-Maintained by **Hostlinku / PT Pixel Gate Digital Media** under the MIT License.
+Maintained by **Hostlinku** under the MIT License.
