@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "Hostlinku vLLM Priority Mode"
+type: software
+version: 0.1.0
+date-released: "2026-12-31"
+url: "https://github.com/hostlinku/vllm-priority-mode"
+repository-code: "https://github.com/hostlinku/vllm-priority-mode"
+license: MIT
+authors:
+  - name: "Hostlinku"
+    website: "https://hostlinku.com/"
+publisher:
+  name: "PT Pixel Gate Digital Media"
+keywords:
+  - vllm
+  - llm-inference
+  - benchmarking
+  - coding-agents

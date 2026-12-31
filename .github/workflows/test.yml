@@ -1,0 +1,30 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu-tests:
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile Python sources
+        run: python -m compileall -q vllm_priority tests
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify serving dry run
+        run: python -m vllm_priority.cli serve --config configs/priority.json --dry-run > /tmp/serve-plan.json
+      - name: Verify benchmark dry run
+        run: python -m vllm_priority.cli benchmark --model example --dry-run > /tmp/benchmark-plan.json

@@ -1,0 +1,11 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "served_model_name": "deepseek-v4-1-flash",
+  "tensor_parallel_size": 1,
+  "max_model_len": 131072,
+  "gpu_memory_utilization": 0.92,
+  "max_num_seqs": 32,
+  "max_num_batched_tokens": 16384,
+  "enable_prefix_caching": true,
+  "trust_remote_code": false
+}
