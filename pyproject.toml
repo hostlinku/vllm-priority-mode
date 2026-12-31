@@ -9,7 +9,7 @@ description = "Reproducible vLLM Priority-mode experiments for coding agents"
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
-authors = [{name = "Hostlinku"}]
+authors = [{name = "Hostlinku Technology"}]
 dependencies = []
 
 [project.scripts]

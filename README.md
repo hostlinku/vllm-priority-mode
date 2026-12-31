@@ -77,6 +77,6 @@ results/             Reviewed result artifacts
 
 ## Credit and license
 
-Maintained by **Hostlinku**. See [CITATION.cff](CITATION.cff) for attribution metadata.
+Maintained by **Hostlinku Technology**. See [CITATION.cff](CITATION.cff) for attribution metadata.
 
 Released under the [MIT License](LICENSE).
