@@ -2,7 +2,7 @@
 
 Reproducible vLLM experiments for coding agents: time to first token, decode throughput, continuous batching, concurrency, and prompt caching.
 
-**No GPU is required to inspect the project, run tests, or generate a dry-run plan.** Real benchmark results remain pending until the configs are executed on documented GPU hardware. No performance figures are fabricated.
+Includes CPU-only tests and dry-run commands so configurations and benchmark plans can be validated before GPU execution. Performance figures are published only with reproducible hardware and software metadata.
 
 ## What is included
 
@@ -12,7 +12,7 @@ Reproducible vLLM experiments for coding agents: time to first token, decode thr
 - Repeatable concurrency tests and JSON result artifacts.
 - A technical article draft explaining what a claim such as “1,000 tokens/s” should actually measure.
 
-## Quickstart without a GPU
+## Quickstart
 
 Requires Python 3.11 or newer.
 
