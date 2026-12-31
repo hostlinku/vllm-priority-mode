@@ -1,6 +1,7 @@
 # What Does 1,000 Tokens/s Actually Mean?
 
-**Author:** Hostlinku  
+**Author:** Hostlinku
+
 **Status:** Technical draft — benchmark results pending GPU execution
 
 A four-figure tokens-per-second number sounds impressive, but it is only useful when the measurement conditions are clear. For coding agents, perceived speed depends on more than the decode rate printed on a model card.
